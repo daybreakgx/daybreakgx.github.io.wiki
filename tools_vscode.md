@@ -1,1 +1,1 @@
-+ [disable vim插件的ctrl快捷键](tools_vscode_vim_ctrl)
++ [disable vim插件的ctrl快捷键](tools_vscode_vim_disable_ctrl)
