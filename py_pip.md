@@ -8,6 +8,7 @@
  pip list | 列出当前python安装的第三方包
  pip list -o | 列出可以升级的第三方包
  pip freeze > req.txt | 按照requirement格式生成已安装的包列表保存到req.txt文件中
+ pip --proxy=http://user:pwd@server:port install package | 通过代理安装指定package
  pip install -r req.txt | 根据req.txt文件中的内容安装第三方包
  pip install -U package | 升级指定的package
  pip uninstall package | 卸载执行的package
