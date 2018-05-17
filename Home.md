@@ -1,6 +1,6 @@
 ### python
  + [pip](py_pip)
- + [virtualenv)(py_env)
+ + [virtualenv](py_env)
 
 ### 工具
  + [VIM](tools_vim)
