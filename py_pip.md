@@ -19,7 +19,7 @@
 在文件中添加如下内容：
 ```
 [global]
-index-url = http://mirrors.aliyun.com/pypi/simple/ # 这里使用的是阿里云的镜像源
+index-url=http://mirrors.aliyun.com/pypi/simple/ # 这里使用的是阿里云的镜像源
 proxy=http://username:passwd@proxy.server:port
 
 [install]
