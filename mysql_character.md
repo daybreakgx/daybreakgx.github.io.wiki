@@ -1,3 +1,30 @@
+> MYSQL版本: 5.7
+
+### 字符集和字符序
++ 字符集(character set): 定义了字符以及字符的编码。
+
++ 字符序(collation): 定义了字符的比较规则。
+
+### MySQL支持的字符集和字符序
+
+查看支持的字符集
+```
+show character set;
+```
+或
+```
+select * from information_schema.character_sets;
+```
+
+查看支持的字符序
+```
+show collation where charset = 'utf8';
+```
+或
+```
+select * from information_schema where character_set_name = 'utf8';
+```
+
 ### MySQL默认字符集
 MySQL对于字符集的指定可以细化到一个数据库，一张表，一列。
 1. 编译MySQL 时，指定了一个默认的字符集，这个字符集是 latin1；
@@ -192,12 +219,16 @@ mysql>
 
 1. 新增列时设置字符集
 ```
-ALTER TABLE tbl_name ADD COLUMN column_name column_type(len) CHARACTER SET character_name [COLLATION collation_name];
+ALTER TABLE tbl_name 
+  ADD COLUMN column_name column_type(len) 
+  CHARACTER SET character_name [COLLATION collation_name];
 ```
 
 2. 修改列的字符集
 ```
-ALTER TABLE tbl_name CHANGE c_name c_name c_type(len) CHARACTER SET character_name [COLLATION collation_name] 
+ALTER TABLE tbl_name 
+  CHANGE c_name c_name c_type(len) 
+  CHARACTER SET character_name [COLLATION collation_name] 
 ```
 
 3. 查看列的字符集
