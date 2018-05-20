@@ -1,6 +1,7 @@
 ### mysql
  + [安装及连接设置](mysql_install)
  + [字符集设置](mysql_character)
+ + [远程连接1130错误](mysql_errcode_1130)
 
 ### python
  + [pip](py_pip)
