@@ -110,7 +110,7 @@ mysql> select @@character_set_database, @@collation_database;
 mysql> 
 ```
 
-### 查看表及表中列的字符集
+### 查看及修改表的字符集
 
 1. 创建表时指定字符集
 ```
@@ -124,6 +124,12 @@ CREATE TABLE tbl_name (column_list)
 ALTER TABLE tbl_name
   [[DEFAULT] CHARACTER SET character_name]
   [COLLATE collation_name]
+```
+
+修改表的同时，将表中所有列的字符集也修改
+```
+ALTER TABLE tbl_name
+  CONVERT TO CHARACTER SET character_name [COLLATION collation_name]
 ```
 
 3. 查看表的字符集
@@ -182,3 +188,46 @@ mysql> show create table test_tbl;
 mysql> 
 ```
 
+### 查看及修改表中指定列的字符集
+
+1. 新增列时设置字符集
+```
+ALTER TABLE tbl_name ADD COLUMN column_name column_type(len) CHARACTER SET character_name [COLLATION collation_name];
+```
+
+2. 修改列的字符集
+```
+ALTER TABLE tbl_name CHANGE c_name c_name c_type(len) CHARACTER SET character_name [COLLATION collation_name] 
+```
+
+3. 查看列的字符集
+```
+mysql> select column_name, character_set_name, collation_name from information_schema.columns where table_schema = 'testdb' and table_name = 'test_tbl';
++-------------+--------------------+-----------------+
+| column_name | character_set_name | collation_name  |
++-------------+--------------------+-----------------+
+| id          | NULL               | NULL            |
+| name        | utf8               | utf8_general_ci |
+| addr        | utf8               | utf8_general_ci |
+| email       | utf8               | utf8_general_ci |
++-------------+--------------------+-----------------+
+4 rows in set (0.00 sec)
+
+mysql> use testdb
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+mysql> show full columns from test_tbl;
++-------+--------------+-----------------+------+-----+---------+-------+---------------------------------+---------+
+| Field | Type         | Collation       | Null | Key | Default | Extra | Privileges                      | Comment |
++-------+--------------+-----------------+------+-----+---------+-------+---------------------------------+---------+
+| id    | int(11)      | NULL            | YES  |     | NULL    |       | select,insert,update,references |         |
+| name  | varchar(255) | utf8_general_ci | YES  |     | NULL    |       | select,insert,update,references |         |
+| addr  | varchar(255) | utf8_general_ci | YES  |     | NULL    |       | select,insert,update,references |         |
+| email | varchar(255) | utf8_general_ci | YES  |     | NULL    |       | select,insert,update,references |         |
++-------+--------------+-----------------+------+-----+---------+-------+---------------------------------+---------+
+4 rows in set (0.00 sec)
+
+mysql> 
+```
