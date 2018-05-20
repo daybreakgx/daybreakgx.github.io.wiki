@@ -1,10 +1,10 @@
-1. 使用mysql -h ip -P 3306 -uroot -p命令远程登录mysql是出现以下错误
+### 使用mysql -h ip -P 3306 -uroot -p命令远程登录mysql是出现以下错误
+
 ERROR 1130 (HY000): Host 'xx.xx.xx.xx' is not allowed to connect to this MySQL server
 
 由于MySql数据默认设置的bind_address为127.0.0.1, 只需要将该配置从配置文件中删除(5.7 在 /etc/mysql/mysql.conf.d/mysqld.cnf)，然后重启mysql服务即可。
 
-
-2. ERROR 1130 (HY000): Host 'xx.xx.xx.xx' is not allowed to connect to this MySQL server
+### ERROR 1130 (HY000): Host 'xx.xx.xx.xx' is not allowed to connect to this MySQL server
 
 由于MySql未对用户设置远程访问权限导致的。默认所有用户都不能远程访问。
 
