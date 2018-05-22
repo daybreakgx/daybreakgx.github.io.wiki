@@ -20,6 +20,6 @@ Collecting mysql-python
 
 解决办法: 
 ```
-apt-get install libmysqld.dev
+apt-get install libmysqld-dev
 pip install mysql-python
 ```
