@@ -1,4 +1,5 @@
-### Bash shell
+### Linux
+ + [linux常用命令](linux_usage)
  + [bash常用用法](bash_usage)
 
 ### mysql
