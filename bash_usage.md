@@ -55,10 +55,6 @@ tmp=16
 tmp=`printf "%x" $tmp`
 ```
 
-### 7. 绑核命令
-taskset -p cpumask pid
-cpumask为2<<corenum,且为十六进制数
-
 ### 8. 循环读取文件内容
 
 有三种方法
