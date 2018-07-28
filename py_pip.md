@@ -14,6 +14,9 @@
  pip --proxy=http://user:pwd@server:port install package | 通过代理安装指定package
  pip install -r req.txt | 根据req.txt文件中的内容安装第三方包
  pip install -U package | 升级指定的package
+ pip install package | 安装最新版本的package
+ pip install pkg==1.0.5 | 安装指定版本的pkg
+ pip install 'pkg>=1.0.5' | 安装不小于某个版本的pkg
  pip uninstall package | 卸载指定的package
 
 ### pip配置文件设置
