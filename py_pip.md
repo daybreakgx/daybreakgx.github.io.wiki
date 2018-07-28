@@ -13,17 +13,21 @@
  pip --proxy=http://user:pwd@server:port install package | 通过代理安装指定package
  pip install -r req.txt | 根据req.txt文件中的内容安装第三方包
  pip install -U package | 升级指定的package
- pip uninstall package | 卸载执行的package
+ pip uninstall package | 卸载指定的package
 
-### pip代理设置
-创建 ～/pip/pip.ini文件
+### pip配置文件设置
+|配置类型|Windows|Unix|
+|---|----|----|
+|per-venv|%VIRTUAL_ENV%\pip.ini|$VIRTUAL_ENV/pip.conf|
+|per-user|%HOME%\pip\pip.ini|$HOME/.pip/pip.conf|
+|site-wide|C:\ProgramData\pip\pip.ini|/etc/pip.conf|
+
+通过`pip config list`命令可以查看配置信息
 
 在文件中添加如下内容：
 ```
 [global]
 index-url=http://mirrors.aliyun.com/pypi/simple/ # 这里使用的是阿里云的镜像源
 proxy=http://username:passwd@proxy.server:port
-
-[install]
 trusted-host=mirrors.aliyun.com
 ```
