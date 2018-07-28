@@ -1,3 +1,5 @@
+### [官方文档](https://pip.pypa.io/en/stable/)
+
 ### 帮助文档
  + pip --help 可以查看pip的帮助文档
  + pip list --help 可以查看pip中某个子命令的帮助文档
