@@ -12,7 +12,7 @@
  + [pip](py_pip)
  + [virtualenv](py_env)
 
-### [nginx]
+### nginx
  + [官方文档](http://nginx.org/en/docs/)
 
 ### 工具
