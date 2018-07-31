@@ -11,6 +11,7 @@
 ### python
  + [pip](py_pip)
  + [virtualenv](py_env)
+ + [使用psutil监控系统内存占用](https://github.com/daybreakgx/daybreakgx.github.io/blob/master/workspace/python/pid_watcher.py)
 
 ### nginx
  + [官方文档](http://nginx.org/en/docs/)
