@@ -52,16 +52,12 @@ ln -s /usr/sbin/sysv-rc-conf /usr/sbin/chkconfig
 
 ```
 update-rc.d [-n] [-f] name remove
-update-rc.d [-n] name defaults [NN]
+update-rc.d [-n] name defaults
 update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
 ```
 
 + 在/etc/init.d/目录下增加自启动的脚本,并添加执行权限
-+ 执行 update-rc.d script_name defaults [NN] 命令
++ 执行 update-rc.d script_name defaults 命令
 
 > 该命令的作用就是在/etc/rc{runlevel}.d/目录下增加一个软链接,指向/etc/init.d/下的指定脚本
-> NN表示两位数字,表示脚本启动的顺序号，按照自己的需要相应修改即可.该顺序适用于当存在多个启动脚本，而它们之间又有先后启动的依赖关系时的场景
-> -n参数表示 Don't do anything, just show what we would do
-> -f参数表示强制删除软链接,即使/etc/init.d目录下的脚本仍然存在, 如果脚本存在,但是未使用-f参数时,命令会执行错误
-
 
