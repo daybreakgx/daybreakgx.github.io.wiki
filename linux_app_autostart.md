@@ -92,5 +92,6 @@ ln -s /usr/sbin/sysv-rc-conf /usr/sbin/chkconfig
 ```
 
 安装后可以使用该命令对已有的启动项进行配置,不能新增和删除启动项.
+
 `chkconfig --level level service on|off`
 
