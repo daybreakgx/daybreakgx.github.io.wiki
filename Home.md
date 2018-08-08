@@ -1,6 +1,7 @@
 ### Linux
  + [linux常用命令](linux_usage)
  + [bash常用用法](bash_usage)
+ + [linux]
 
 ### mysql
  + [安装及连接设置](mysql_install)
