@@ -34,54 +34,7 @@ exit 0
 root:/etc/rc5.d$
 ```
 
-操作系统中的runlevel为5, 系统中rc.local是个普通文件不是链接，该文件的执行是在/etc/rc5.d/S05rc.local中调用的。S05rc.local是个软链接文件，指向/etc/init.d/rc.local，文件内容如下:
-```
-root:/etc/rc5.d$ cat /etc/init.d/rc.local 
-#! /bin/sh
-### BEGIN INIT INFO
-# Provides:          rc.local
-# Required-Start:    $all
-# Required-Stop:
-# Default-Start:     2 3 4 5
-# Default-Stop:
-# Short-Description: Run /etc/rc.local if it exist
-### END INIT INFO
-
-
-PATH=/sbin:/usr/sbin:/bin:/usr/bin
-
-. /lib/init/vars.sh
-. /lib/lsb/init-functions
-
-do_start() {
-	if [ -x /etc/rc.local ]; then
-	        [ "$VERBOSE" != no ] && log_begin_msg "Running local boot scripts (/etc/rc.local)"
-		/etc/rc.local
-		ES=$?
-		[ "$VERBOSE" != no ] && log_end_msg $ES
-		return $ES
-	fi
-}
-
-case "$1" in
-    start)
-	do_start
-        ;;
-    restart|reload|force-reload)
-        echo "Error: argument '$1' not supported" >&2
-        exit 3
-        ;;
-    stop|status)
-        # No-op
-        exit 0
-        ;;
-    *)
-        echo "Usage: $0 start|stop" >&2
-        exit 3
-        ;;
-esac
-root:/etc/rc5.d$ 
-```
+操作系统中的runlevel为5, 系统中rc.local是个普通文件不是链接，该文件的执行是在/etc/rc5.d/S05rc.local中调用的。S05rc.local是个软链接文件，指向/etc/init.d/rc.local.
 
 ### 二: 采用chkconfig命令
 
@@ -94,4 +47,21 @@ ln -s /usr/sbin/sysv-rc-conf /usr/sbin/chkconfig
 安装后可以使用该命令对已有的启动项进行配置,不能新增和删除启动项.
 
 `chkconfig --level level service on|off`
+
+### 三: update-rc.d命令
+
+```
+update-rc.d [-n] [-f] name remove
+update-rc.d [-n] name defaults [NN]
+update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
+```
+
++ 在/etc/init.d/目录下增加自启动的脚本,并添加执行权限
++ 执行 update-rc.d script_name defaults [NN] 命令
+
+> 该命令的作用就是在/etc/rc{runlevel}.d/目录下增加一个软链接,指向/etc/init.d/下的指定脚本
+> NN表示两位数字,表示脚本启动的顺序号，按照自己的需要相应修改即可.该顺序适用于当存在多个启动脚本，而它们之间又有先后启动的依赖关系时的场景
+> -n参数表示 Don't do anything, just show what we would do
+> -f参数表示强制删除软链接,即使/etc/init.d目录下的脚本仍然存在, 如果脚本存在,但是未使用-f参数时,命令会执行错误
+
 
