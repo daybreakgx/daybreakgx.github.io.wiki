@@ -61,3 +61,6 @@ update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
 
 > 该命令的作用就是在/etc/rc{runlevel}.d/目录下增加一个软链接,指向/etc/init.d/下的指定脚本
 
+### 四: rcconf命令
+
+使用命令`apt-get install rcconf`安装,该命令功能于chkconfig类似
