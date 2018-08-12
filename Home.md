@@ -1,5 +1,5 @@
 ### Linux
- + [linux常用命令](linux_usage)
+ + [linux常见用法](linux_usage)
  + [bash常用用法](bash_usage)
  + [linux开机自启动配置](linux_app_autostart)
 
