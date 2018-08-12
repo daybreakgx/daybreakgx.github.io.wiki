@@ -12,6 +12,7 @@
 ### python
  + [pip](py_pip)
  + [virtualenv](py_env)
+ + [celery官方文档](http://docs.celeryproject.org/en/master/index.html)
  + [使用psutil监控系统内存占用](https://github.com/daybreakgx/daybreakgx.github.io/blob/master/workspace/python/pid_watcher.py)
 
 ### nginx
@@ -21,3 +22,4 @@
  + [VIM](tools_vim)
  + [VSCode](tools_vscode)
  + [git](tools_git)
+ + [ansible](tools_ansible)
