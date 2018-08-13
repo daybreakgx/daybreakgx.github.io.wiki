@@ -23,6 +23,7 @@ flush privileges;
 + flush privileges 让权限立即生效
 
 > 取消授权: revoke all privileges on \*.\* from 'root'@'%';
+
 > 查看授权: show grants;   show grants for user@ip;
 
 方法二: 该表
