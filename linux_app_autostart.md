@@ -64,3 +64,8 @@ update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
 ### 四: rcconf命令
 
 使用命令`apt-get install rcconf`安装,该命令功能于chkconfig类似
+
+### 五: 查看开机自启动日志
+
++ systemctl status rc-local.service
++ journalctl -e -u rc.local.service
