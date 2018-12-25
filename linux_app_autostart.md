@@ -70,4 +70,4 @@ update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
 + systemctl status rc-local.service
 + journalctl -e -u rc.local.service
 
-### [设置自定义脚本开机自启动](https://blog.csdn.net/daidaineteasy/article/details/54864776)
+### 六: [设置自定义脚本开机自启动](https://blog.csdn.net/daidaineteasy/article/details/54864776)
