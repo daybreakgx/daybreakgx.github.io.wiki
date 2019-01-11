@@ -10,6 +10,7 @@
  + [mysql-python安装](mysql_python_install)
 
 ### python
+ + [pylint](https://python.freelycode.com/contribution/detail/491)
  + [pip](py_pip)
  + [virtualenv](py_env)
  + [celery官方文档](http://docs.celeryproject.org/en/master/index.html)
