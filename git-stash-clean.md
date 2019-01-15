@@ -32,7 +32,7 @@
 
   删除栈中的所有信息
 
-- git stash branch <branchname> [stash]
+- git stash branch \<branchname\> [stash]
 
   创建一个新的分支，检出栈中的指定的数据，然后删除栈中的数据。这种方式避免了产生冲突。
 
