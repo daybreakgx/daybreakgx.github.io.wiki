@@ -6,7 +6,7 @@
 
   显示当前所有保存的进度的列表。最近的一次是stash@{0}
 
-- git stash show [<options>][<stash>]
+- git stash show [\<options\>][\<stash\>]
 
   查看某一个保存进度的修改内容。
 
