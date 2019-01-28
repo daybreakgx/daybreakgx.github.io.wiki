@@ -23,7 +23,7 @@
 ### docker
  + [常见问题](docker_faq)
 
-### [k8s] (k8s)
+### [k8s](k8s)
  
 
 ### 工具
