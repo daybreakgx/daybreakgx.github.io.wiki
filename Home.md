@@ -23,6 +23,9 @@
 ### docker
  + [常见问题](docker_faq)
 
+### k8s
+ + [官方文档](https://kubernetes.io/docs/home)
+
 ### 工具
  + [VIM](tools_vim)
  + [VSCode](tools_vscode)
