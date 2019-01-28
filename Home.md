@@ -3,6 +3,7 @@
  + [bash常用用法](bash_usage)
  + [linux开机自启动配置](linux_app_autostart)
  + [ubuntu](ubuntu)
+ + [查看内核编译选项](kernel_make_options)
 
 ### mysql
  + [安装及连接设置](mysql_install)
