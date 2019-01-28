@@ -10,4 +10,4 @@
 
 + [安装经验贴3](http://blog.csdn.net/alinyua/article/details/82774357)
 
-+ [安装经验贴4](https://qii404.me/2018/01/06/minikube.html)
++ [安装经验贴4](https://qii404.me/2018/01/06/minukube.html)
