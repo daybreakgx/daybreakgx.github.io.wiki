@@ -2,6 +2,7 @@
  + [linux常见用法](linux_usage)
  + [bash常用用法](bash_usage)
  + [linux开机自启动配置](linux_app_autostart)
+ + [ubuntu](ubuntu)
 
 ### mysql
  + [安装及连接设置](mysql_install)
