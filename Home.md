@@ -36,4 +36,4 @@
  + [ansible](tools_ansible)
 
 ### 优秀blog
- + [朱双印个人日志](www.zsythink.net)
+ + [朱双印个人日志](http://www.zsythink.net)
