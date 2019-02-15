@@ -6,4 +6,4 @@
 
 + [token过期后，新增节点](https://blog.csdn.net/maijion/article/details/79686934)
 
-+ [ingress实战](https://blog.frongnew.com/2018/06/kubernetes-ingress-1.html)
++ [ingress实战](https://blog.frognew.com/2018/06/kubernetes-ingress-1.html)
