@@ -6,6 +6,8 @@
  + [centos](centos)
  + [查看内核编译选项](kernel_make_options)
 
+### [jenkins](jenkins-home)
+
 ### mysql
  + [安装及连接设置](mysql_install)
  + [字符集设置](mysql_character)
