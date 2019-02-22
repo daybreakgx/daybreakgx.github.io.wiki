@@ -1,1 +1,1 @@
-+ [](https://www.58jb.com/html/159.html)
++ [rpm安装修改Jenkins_home](https://www.58jb.com/html/159.html)
