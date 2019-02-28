@@ -1,1 +1,1 @@
-+ [MDN web doc](https://developer.mazilla.org/zh-CN/docs/Web/HTTP)
++ [MDN web doc](https://developer.mozilla.org/zh-CN/docs/Web/HTTP)
