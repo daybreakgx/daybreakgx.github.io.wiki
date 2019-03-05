@@ -40,3 +40,5 @@
 
 ### 优秀blog
  + [朱双印个人日志](http://www.zsythink.net)
+
+ + [IT人故事会](https://idig8.com)
