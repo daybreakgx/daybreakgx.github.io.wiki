@@ -3,5 +3,6 @@
 + [使用kubeadm部署k8s](kubeadm_k8s)
 + [deployk8s](https://github.com/gritrana/deployk8s)
 + [cfssl工具](https://blog.51cto.com/liuzhengwei521/2120535)
++ [k8s安装之证书验证](https://blog.csdn.net/qq_34463875/article/details/71425661)
 + [Jenkens-k8s](Jenkins-k8s)
 + [部署dashboard](https://blog.csdn.net/networken/article/details/85607593)
