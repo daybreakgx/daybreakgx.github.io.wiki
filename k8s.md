@@ -1,5 +1,6 @@
 + [官方文档](https://kubernetes.io/docs/home)
 + [minikube](k8s_minikube)
 + [使用kubeadm部署k8s](kubeadm_k8s)
++ [deployk8s](https://github.com/gritrana/deployk8s)
 + [Jenkens-k8s](Jenkins-k8s)
 + [部署dashboard](https://blog.csdn.net/networken/article/details/85607593)
