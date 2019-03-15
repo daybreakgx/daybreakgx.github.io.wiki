@@ -5,6 +5,7 @@
  + [ubuntu](ubuntu)
  + [centos](centos)
  + [查看内核编译选项](kernel_make_options)
+ + [linux下rsync加inotify-tools实现数据实时同步](https://www.cnblogs.com/WYSQLZOUQI/p/5130168.html)
 
 ### [jenkins](jenkins-home)
 
