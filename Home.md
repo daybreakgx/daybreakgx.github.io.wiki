@@ -21,7 +21,7 @@
  + [virtualenv](py_env)
  + [celery官方文档](http://docs.celeryproject.org/en/master/index.html)
  + [使用psutil监控系统内存占用](https://github.com/daybreakgx/daybreakgx.github.io/blob/master/workspace/python/pid_watcher.py)
- + [supervisor](http://liyangliang.me/posts/2015/06/using-supervisior)
+ + [supervisor](http://liyangliang.me/posts/2015/06/using-supervisor)
 
 ### nginx
  + [官方文档](http://nginx.org/en/docs/)
