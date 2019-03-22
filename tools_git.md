@@ -3,3 +3,4 @@
 + [windows下使用beyond compare作为git的对比和合并工具](https://my.oschina.net/u/1010578/blog/348731)
 + [log常用命令](git-log-cmds)
 + [储藏与清理](git-stash-clean)
++ [远程仓库版本回退](https://blog.csdn.net/fuchaosz/article/details/52170105)
