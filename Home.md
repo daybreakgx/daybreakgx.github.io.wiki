@@ -17,11 +17,7 @@
 
 ### [HTTP](http)
 
-### 工具
- + [VIM](tools_vim)
- + [VSCode](tools_vscode)
- + [git](tools_git)
- + [ansible](tools_ansible)
+### [Tools](tools_home)
 
 ### 优秀blog
  + [朱双印个人日志](http://www.zsythink.net)
