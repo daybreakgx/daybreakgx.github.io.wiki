@@ -1,0 +1,7 @@
+ + [linux常见用法](linux_usage)
+ + [bash常用用法](bash_usage)
+ + [linux开机自启动配置](linux_app_autostart)
+ + [ubuntu](ubuntu)
+ + [centos](centos)
+ + [查看内核编译选项](kernel_make_options)
+ + [linux下rsync加inotify-tools实现数据实时同步](https://www.cnblogs.com/MYSQLZOUQI/p/5130168.html)
