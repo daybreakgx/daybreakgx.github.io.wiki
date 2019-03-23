@@ -4,13 +4,7 @@
 
 ### [mysql](mysql_first)
 
-### python
- + [pylint](https://python.freelycode.com/contribution/detail/491)
- + [pip](py_pip)
- + [virtualenv](py_env)
- + [celery官方文档](http://docs.celeryproject.org/en/master/index.html)
- + [使用psutil监控系统内存占用](https://github.com/daybreakgx/daybreakgx.github.io/blob/master/workspace/python/pid_watcher.py)
- + [supervisor](http://liyangliang.me/posts/2015/06/using-supervisor)
+### [python](python_first)
 
 ### nginx
  + [官方文档](http://nginx.org/en/docs/)
